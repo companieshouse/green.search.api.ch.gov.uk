@@ -1,9 +1,8 @@
 # green.search.api.ch.gov.uk
 
-The green version of the search API queries the alphabetical search index in
-OpenSearch for company information. It also supports adding or updating
-companies in the index and deleting them. The service uses the alphakey service
-to generate keys for alphabetical searches.
+The green version of the Search API queries the alphabetical search index in OpenSearch to retrieve company information. 
+It also supports creating, updating, and deleting company records within the index. 
+The service integrates with the alphakey service to generate search keys used for alphabetical company searches.
 
 ## Requirements
 
@@ -14,7 +13,7 @@ to generate keys for alphabetical searches.
 
 ## Getting started
 
-1. Configure the environment variables below for your environment.
+1. Configure the environment variables below.
 2. Build the application:
 
    ```sh
